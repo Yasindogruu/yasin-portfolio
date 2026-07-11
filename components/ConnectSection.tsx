@@ -14,7 +14,7 @@ export function ConnectSection() {
       className="relative z-[1] mx-auto max-w-4xl scroll-mt-24 select-none px-4 pb-24 pt-10 text-center sm:px-6"
     >
       <h2 className="text-sm font-medium uppercase tracking-widest text-white/40">
-        Connect
+        Contact
       </h2>
 
       <div className="mt-6 flex flex-wrap justify-center gap-4">
